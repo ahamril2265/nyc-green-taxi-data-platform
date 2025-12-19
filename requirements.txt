@@ -1,0 +1,7 @@
+pandas
+numpy
+pyarrow
+loguru
+faker
+scikit-learn
+streamlit
